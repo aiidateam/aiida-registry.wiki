@@ -105,12 +105,13 @@ To do so, you can run the registry check locally.
 Clone this repository and install the dependencies:
 ```bash
 git clone https://github.com/aiidateam/aiida-registry.git
-pip install aiida-registry
+cd aiida-registry
+pip install -e .
 ```
 
 Fetch the metadata and run installation test or your plugin
 ```bash
-aiida-registry fetch-metadata <plugin-name>
+aiida-registry fetch <plugin-name>
 aiida-registry test-install
 ```
 
